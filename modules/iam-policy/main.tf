@@ -1,8 +1,8 @@
 resource "aws_aim_policy" "this" {
-    name = var.name
-    path = var.path
-    description = var.description
-    policy = var.policy_json
+  name        = var.name
+  path        = var.path
+  description = var.description
+  policy      = var.policy_json
 
-    tags = var.tags
+  tags = var.tags
 }

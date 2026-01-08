@@ -5,40 +5,40 @@ variable "provider_url" {
 }
 
 variable "client_id_list" {
-    type = list(string)
-    default = ["sts.amazonaws.com"]
+  type    = list(string)
+  default = ["sts.amazonaws.com"]
 }
 
 variable "thumbprint_list" {
-    type = list(string)
-    description = "thumbprintnlist for OIDC provider. Check AWS docs for current value"
+  type        = list(string)
+  description = "thumbprintnlist for OIDC provider. Check AWS docs for current value"
 }
 
 variable "role_name" {
-    type = string
+  type = string
 }
 
 variable "repositories" {
-    description = <<EOT
+  description = <<EOT
     List of allowed repositories in format "owner/repo".
     Example: [myorg/myrepo""]\
     EOT
-    type = string
+  type        = string
 }
 
-variable "audience"{
-    description = "OIDC audience allowed in condition (usually sts.amazon.com)"
-    type = list(string)
-    default = ["sts.amazon.com"]
+variable "audience" {
+  description = "OIDC audience allowed in condition (usually sts.amazon.com)"
+  type        = list(string)
+  default     = ["sts.amazon.com"]
 }
 
 variable "managed_policy_arns" {
-    description = "Policies to attach to the role."
-    type = list(string)
-    default = []
+  description = "Policies to attach to the role."
+  type        = list(string)
+  default     = []
 }
 
 variable "tags" {
-    type= map(string)
-    default = []
+  type    = map(string)
+  default = []
 }

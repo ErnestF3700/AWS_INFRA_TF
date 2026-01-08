@@ -1,24 +1,24 @@
 variable "name" {
-    type = string
+  type = string
 }
 
-variable "path"{
-    type = string
-    default ="/"
+variable "path" {
+  type    = string
+  default = "/"
 }
 
 variable "description" {
-    type = string
-    default = "Managed by terraform"
+  type    = string
+  default = "Managed by terraform"
 }
 
-variable "policy_json"{
-    description = "IAM POLICY JSON doc."
-    type = string
+variable "policy_json" {
+  description = "IAM POLICY JSON doc."
+  type        = string
 }
 
 variable "tags" {
-    type = map(string)
-    default = []
+  type    = map(string)
+  default = []
 }
 

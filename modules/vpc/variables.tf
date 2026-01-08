@@ -5,22 +5,22 @@ variable "name" {
 }
 
 variable "cidr_block" {
-    type = string
-    description  = "CIDR block for the VPC"
+  type        = string
+  description = "CIDR block for the VPC"
 }
 
-variable "enable_dns_support"{
-    type= bool
-    default=true
-}
-
-variable "enable_dns_hostnames"{
-  type = bool
+variable "enable_dns_support" {
+  type    = bool
   default = true
 }
 
-variable "tags"{
-  type = map(string)
-  default = {}
+variable "enable_dns_hostnames" {
+  type    = bool
+  default = true
+}
+
+variable "tags" {
+  type        = map(string)
+  default     = {}
   description = "tags for VPC"
 }
